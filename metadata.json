@@ -1,0 +1,6 @@
+{
+  "name": "Bit Bit Bakery",
+  "description": "Artisanal bakery specializing in handcrafted cupcakes, madeleines, cookies, and butter cakes with daily fresh bakes, interactive Instagram feed, and seamless online checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

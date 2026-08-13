@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FCFAF7;
+  --ink: #2D2926;
+  --accent: #D9B99B;
+  --border: #E5DED4;
+  --font-serif: 'Georgia', serif;
+  --font-sans: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
